@@ -1,0 +1,11 @@
+{
+  "generated": "2026-12-31 08:21:06 +0000",
+  "checked": 108743,
+  "dead": 10454,
+  "protected_kept": 1708,
+  "unclear_kept": 5821,
+  "queries": 165610,
+  "qps": 159,
+  "elapsed_sec": 1040.0,
+  "dead_ratio": 9.61
+}
