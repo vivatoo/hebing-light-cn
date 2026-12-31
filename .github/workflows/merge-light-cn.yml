@@ -1,0 +1,39 @@
+name: merge light-cn rules
+
+on:
+  schedule:
+    - cron: "20 */6 * * *"   # 每 6 小时（UTC）
+  workflow_dispatch:          # 支持手动 Run workflow
+
+permissions:
+  contents: write
+
+concurrency:
+  group: merge-light-cn
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Merge rules
+        run: python merge_light_cn_rules.py
+
+      - name: Commit
+        run: |
+          git config user.name  "rule-bot"
+          git config user.email "rule-bot@users.noreply.github.com"
+          git add adblock-light-cn.txt light-cn-stats.json
+          if git diff --cached --quiet; then
+            echo "无变化，跳过提交"
+          else
+            git commit -m "chore: update light-cn rules $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push || (git pull --rebase --autostash && git push)
+          fi
