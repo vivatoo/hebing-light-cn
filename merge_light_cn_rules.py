@@ -99,6 +99,13 @@ PROTECT_ROOTS = sorted(set(CARRIER_ROOTS) | set(SYSTEM_ROOTS) | {
     "ximalaya.com", "netease.im", "ele.me", "didi.cn",
 })
 
+try:                                   # Actions 里 stdout 编码可能不是 UTF-8
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    sys.stderr.reconfigure(encoding="utf-8", errors="replace")
+except Exception:
+    pass
+
+
 RULE_RE = re.compile(r"^(@@)?\|\|(.+?)\^$")
 
 
