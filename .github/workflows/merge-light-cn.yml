@@ -9,8 +9,12 @@ permissions:
   contents: write
 
 concurrency:
-  group: merge-light-cn
+  group: hebing-light-cn-rules   # 与 weekly check 共用同一组，两个任务不会同时跑
   cancel-in-progress: false
+
+env:
+  PYTHONIOENCODING: utf-8
+  PYTHONUNBUFFERED: "1"
 
 jobs:
   build:
@@ -26,14 +30,29 @@ jobs:
       - name: Merge rules
         run: python merge_light_cn_rules.py
 
-      - name: Commit
+      - name: Commit and push
         run: |
+          set -u
           git config user.name  "rule-bot"
           git config user.email "rule-bot@users.noreply.github.com"
-          git add adblock-light-cn.txt light-cn-stats.json
+
+          for f in adblock-light-cn.txt light-cn-stats.json; do
+            if [ -f "$f" ]; then git add "$f"; else echo "跳过缺失文件 $f"; fi
+          done
+
           if git diff --cached --quiet; then
             echo "无变化，跳过提交"
-          else
-            git commit -m "chore: update light-cn rules $(date -u +'%Y-%m-%d %H:%M UTC')"
-            git push || (git pull --rebase --autostash && git push)
+            exit 0
           fi
+
+          git commit -m "chore: update light-cn rules $(date -u +'%Y-%m-%d %H:%M UTC')"
+
+          for i in 1 2 3 4 5; do
+            if git push; then echo "push 成功"; exit 0; fi
+            echo "第 $i 次 push 失败，拉取远端后重试"
+            git pull --rebase --autostash -X ours origin main || git rebase --abort || true
+            sleep 3
+          done
+          echo "多次重试仍失败"
+          exit 1
+#（注：内容由AI生成）
