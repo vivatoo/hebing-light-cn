@@ -1,0 +1,42 @@
+name: check dead domains (weekly)
+
+on:
+  schedule:
+    - cron: "0 4 * * 1"      # 每周一 04:00 UTC = 北京时间 12:00
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: check-dead
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check DNS for every domain
+        run: python check_dead_domains.py --workers 90
+
+      - name: Rebuild merged list without dead domains
+        run: python merge_light_cn_rules.py
+
+      - name: Commit
+        run: |
+          git config user.name  "rule-bot"
+          git config user.email "rule-bot@users.noreply.github.com"
+          git add dead-domains.txt dead-stats.json adblock-light-cn.txt light-cn-stats.json
+          if git diff --cached --quiet; then
+            echo "无变化，跳过提交"
+          else
+            git commit -m "chore: weekly dead-domain check $(date -u +'%Y-%m-%d UTC')"
+            git push || (git pull --rebase --autostash && git push)
+          fi
