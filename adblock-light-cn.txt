@@ -1,6 +1,6 @@
 ! Title: 轻量中国版 anti-AD + 秋风 + HaGeZi Light(中国子集)
 ! Description: 国内 App 广告/追踪拦截，已排除运营商免流认证域与解析失效域名
-! Generated: 2026-12-31 08:21:47 +0000
+! Generated: 2026-12-31 19:59:44 +0000
 ! Entries: 域名 98312 / 例外 48 / 通配 58
 ! Source: anti-AD + AWAvenue(秋风) + HaGeZi Light(china subset)
 ! Repo: 自用合并规则，请勿二次分发
@@ -48557,6 +48557,7 @@
 ||tsesmxqnhiihy.site^
 ||tsfidvbipwedg.site^
 ||tsflwfmjthizq.site^
+||tsgyg.cn^
 ||tshnjvgecwtbzk.com^
 ||tshvyovuuyxyh.site^
 ||tsk4.com^
@@ -73529,7 +73530,6 @@
 ||m.topschooljobs.org^
 ||m.topya.com^
 ||m.trb.com^
-||m.tsgyg.cn^
 ||m.tv12h.cn^
 ||m.txtxr.com^
 ||m.u0r9.cn^
