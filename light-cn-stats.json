@@ -1,0 +1,22 @@
+{
+  "sources": {
+    "anti-AD": 106596,
+    "秋风": 1020,
+    "HaGeZi Light(全表)": 101848,
+    "HaGeZi Light(中国相关)": 3846
+  },
+  "carrier_excluded": 32,
+  "parent_folded": 522,
+  "before_dead": 108743,
+  "exceptions": 48,
+  "wildcards": 58,
+  "dead_total_in_file": 10484,
+  "dead_removed": 10484,
+  "dead_protected_kept": 0,
+  "generated": "2026-12-31 07:34:02 +0000",
+  "output": "adblock-light-cn.txt",
+  "domains": 98259,
+  "total_rules": 98365,
+  "bytes": 2174609,
+  "elapsed_sec": 39.8
+}
