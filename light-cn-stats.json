@@ -1,22 +1,22 @@
 {
   "sources": {
-    "anti-AD": 106596,
+    "anti-AD": 108013,
     "秋风": 1020,
-    "HaGeZi Light(全表)": 102121,
-    "HaGeZi Light(中国相关)": 3867
+    "HaGeZi Light(全表)": 102136,
+    "HaGeZi Light(中国相关)": 3872
   },
   "carrier_excluded": 32,
   "parent_folded": 522,
-  "before_dead": 108765,
+  "before_dead": 110183,
   "exceptions": 48,
   "wildcards": 58,
   "dead_total_in_file": 10454,
-  "dead_removed": 10453,
+  "dead_removed": 10434,
   "dead_protected_kept": 0,
-  "generated": "2026-12-31 19:59:44 +0000",
+  "generated": "2027-01-01 07:16:06 +0000",
   "output": "adblock-light-cn.txt",
-  "domains": 98312,
-  "total_rules": 98418,
-  "bytes": 2176307,
-  "elapsed_sec": 39.9
+  "domains": 99749,
+  "total_rules": 99855,
+  "bytes": 2205626,
+  "elapsed_sec": 35.0
 }
