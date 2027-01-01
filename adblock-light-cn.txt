@@ -1,7 +1,7 @@
 ! Title: 轻量中国版 anti-AD + 秋风 + HaGeZi Light(中国子集)
 ! Description: 国内 App 广告/追踪拦截，已排除运营商免流认证域与解析失效域名
-! Generated: 2027-01-01 07:16:06 +0000
-! Entries: 域名 99749 / 例外 48 / 通配 58
+! Generated: 2027-01-01 20:03:53 +0000
+! Entries: 域名 99745 / 例外 48 / 通配 58
 ! Source: anti-AD + AWAvenue(秋风) + HaGeZi Light(china subset)
 ! Repo: 自用合并规则，请勿二次分发
 !
@@ -532,6 +532,7 @@
 ||1tlm.cn^
 ||1ts03.top^
 ||1ts07.top^
+||1ts11.top^
 ||1ts15.top^
 ||1ts17.top^
 ||1ts18.top^
@@ -5271,7 +5272,6 @@
 ||apitd.net^
 ||apitiny.net^
 ||apizqaczw.com^
-||apkevery.com^
 ||apkomwofwbbjt.space^
 ||apkonline.ru^
 ||apkxkrkoqtsmt.website^
@@ -28998,7 +28998,6 @@
 ||ldgnrtn.com^
 ||ldgwfzopxopoq.online^
 ||ldhmeqlxdgksm.site^
-||ldhy.click^
 ||ldiukrhlzqxus.space^
 ||ldjchxxckstvq.space^
 ||ldkukylbqx.com^
@@ -35718,7 +35717,6 @@
 ||okopuhtgqgelr.space^
 ||okoulvuvtzurb.site^
 ||okoumegastful.com^
-||okpool.top^
 ||okq2b5zjft.com^
 ||okqefbozkgqvd.website^
 ||okrasbj6.de^
@@ -37389,7 +37387,6 @@
 ||pdfexpert.cc^
 ||pdflurcnhmcjr.site^
 ||pdfsearchhq.com^
-||pdfxd.com^
 ||pdgifgpbfasrb.online^
 ||pdgpnhkixqobm.online^
 ||pdhczgyipnutk.website^
@@ -53424,6 +53421,7 @@
 ||waneycany.com^
 ||wanfeng1.com^
 ||wangalamascled.com^
+||wangbiaowangzhan.cn^
 ||wangdq.com^
 ||wangfenxi.com^
 ||wangheebehav.com^
@@ -55674,6 +55672,7 @@
 ||xiacai.com^
 ||xiacaidd.com^
 ||xianliao.me^
+||xianshangzixun.com^
 ||xianshangzixun.net^
 ||xiaoangel.com^
 ||xiaobaixitong.com^
@@ -65479,6 +65478,7 @@
 ||countly-rel-usa.haimacloud.com^
 ||countly.growatt.com^
 ||countly.haimawan.com^
+||countly.jspp.com^
 ||couponcp-a.akamaihd.net^
 ||covenant.psjhealth.org^
 ||cowhmc.docmorris.de^
@@ -69560,7 +69560,6 @@
 ||fancydigital.com.cn^
 ||fansign.streamray.com^
 ||fanxing.kugou.com^
-||fanyi-youdao.com.cn^
 ||fanyi100.com.cn^
 ||fanyiegg.youdao.com^
 ||faokwl.sklepogrodniczy.pl^
@@ -70999,7 +70998,6 @@
 ||hdns.ksyun.com^
 ||hdu-deeplinks.mindtickle.com^
 ||hdxdhu.zumnorde.de^
-||hdyj168.com.cn^
 ||heads-fa.spotify.com^
 ||health-metrics-api.setapp.com^
 ||health.atlanticgeneral.org^
@@ -90669,7 +90667,6 @@
 ||wowanalytics.co.uk^
 ||wowrdm.stepstone.at^
 ||wozdcc.vidaxl.at^
-||wp-youdao.com.cn^
 ||wpan.sc2yun.com^
 ||wpauvu.obuvki.bg^
 ||wpb.wgplayer.com^
@@ -91970,7 +91967,6 @@
 ||ad.data.lianjia.com^
 ||ad.dev.360.cn^
 ||ad.docer.wps.cn^
-||ad.eepw.com.cn^
 ||ad.eu.xiaomi.com^
 ||ad.funshion.org.cn^
 ||ad.games.dmm.com^
